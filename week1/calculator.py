@@ -25,5 +25,5 @@ def power(base: float, exponent: float) -> float:
  """Return base raised to the power of exponent."""
  return base ** exponent
 def is_even(n: int) -> bool:
- """Return True if n is even, False otherwise."""
- return n % 2 == 0
+    return n % 2 == 0 
+    pass
